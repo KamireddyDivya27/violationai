@@ -1,0 +1,42 @@
+# Core ML / CV
+ultralytics==8.2.0          # YOLOv8
+torch==2.3.0
+torchvision==0.18.0
+opencv-python==4.9.0.80
+mediapipe==0.10.14           # Pose estimation
+numpy==1.26.4
+Pillow==10.3.0
+scikit-learn==1.4.2
+
+# LPR / OCR
+easyocr==1.7.1
+wpod-net                     # License plate detection
+
+# Image enhancement
+scipy==1.13.0
+
+# Backend / API
+fastapi==0.111.0
+uvicorn==0.29.0
+celery==5.4.0
+redis==5.0.4
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.30
+python-multipart==0.0.9
+python-dotenv==1.0.1
+
+# Evidence & hashing
+cryptography==42.0.7
+
+# Analytics & reporting
+pandas==2.2.2
+matplotlib==3.9.0
+folium==0.16.0
+reportlab==4.2.0
+
+# Monitoring
+prometheus-client==0.20.0
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.7

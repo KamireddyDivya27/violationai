@@ -1,0 +1,13 @@
+# ViolationAI — Lightweight requirements (demo mode, no GPU needed)
+# Install with: pip install -r requirements-demo.txt
+
+opencv-python==4.9.0.80
+numpy==1.26.4
+Pillow==10.3.0
+scipy==1.13.0
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+python-dotenv==1.0.1
+sqlalchemy==2.0.30
+pandas==2.2.2
